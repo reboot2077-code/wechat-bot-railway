@@ -1,0 +1,12 @@
+{
+  "wechat": {
+    "token": "${WECHAT_TOKEN}",
+    "appId": "${WECHAT_APPID}",
+    "appSecret": "${WECHAT_APPSECRET}"
+  },
+  "ai": {
+    "provider": "xiaomi",
+    "apiKey": "${AI_API_KEY}",
+    "model": "mimo-v2.5"
+  }
+}
